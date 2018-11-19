@@ -1,4 +1,5 @@
 =Install=
+
 Step 1: Download the latest version of SCPSLSM.
 
 Step 2: Open the download and extract it to your desktop.
@@ -12,6 +13,7 @@ Step 5: A console will open and wait for it to say you can quit then exit the co
 Step 6: Another console will open and it will auto close once finished when it finishes you may close out the installer.
 
 =Setup Application=
+
 Step 1: Open any folder by any means then go to the folder destination bar and type “%appdata%” then navigate to the SCP Secret Labatory folder.
 
 Step 2: Copy the address in the destination bar.
