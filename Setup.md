@@ -19,6 +19,7 @@ Step 2: Copy the address in the destination bar.
 Step 3: Go to the folder on your desktop named “SCPSLSM”.
 
 Step 4: Open SCPSL Server Maker.
+
 Step 5: Go to the “Settings” tab.
 
 Step 6: Put that copied address from the destination bar into the bar with a label above it that says “Appdata SCPSL folder”.
